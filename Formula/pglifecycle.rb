@@ -1,28 +1,28 @@
 class Pglifecycle < Formula
   desc "PostgreSQL schema management tool"
   homepage "https://github.com/gmr/pglifecycle"
-  version "2.0.0-beta.4"
+  version "2.0.0-beta.5"
   license "BSD-3-Clause"
 
   on_macos do
     on_arm do
-      url "https://github.com/gmr/pglifecycle/releases/download/2.0.0-beta.4/pglifecycle-aarch64-apple-darwin.tar.gz"
-      sha256 "deb855431f4c935bc4faf7afdb93061f5c43f54f5fc21715bf562b5cb97bf765"
+      url "https://github.com/gmr/pglifecycle/releases/download/2.0.0-beta.5/pglifecycle-aarch64-apple-darwin.tar.gz"
+      sha256 "eda4c690f8093210287a0b85fa5295c108023a59427af0213fc379d855a06a98"
     end
     on_intel do
-      url "https://github.com/gmr/pglifecycle/releases/download/2.0.0-beta.4/pglifecycle-x86_64-apple-darwin.tar.gz"
-      sha256 "06a895d0f55e603be9fe076573129ce6af5ef48f3017b7ee7c3b37f0f50bcfc8"
+      url "https://github.com/gmr/pglifecycle/releases/download/2.0.0-beta.5/pglifecycle-x86_64-apple-darwin.tar.gz"
+      sha256 "0e2b98a28246d3eb351c8efd009e4fad0dd0aca2b468665009babbc231e375d3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gmr/pglifecycle/releases/download/2.0.0-beta.4/pglifecycle-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "420892b6f651fd287ab5a36d5fa825bc791fabb9c9b0cf983342ebbdc80a02f6"
+      url "https://github.com/gmr/pglifecycle/releases/download/2.0.0-beta.5/pglifecycle-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "46bd62b7fb6999515db46398fc5f6b781d56d43768e90ce85eac2dbb349fe322"
     end
     on_intel do
-      url "https://github.com/gmr/pglifecycle/releases/download/2.0.0-beta.4/pglifecycle-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9673febe3f17a3286d53a87e722501a7f1c1a08876e2d27717f4aa297ef9cf7a"
+      url "https://github.com/gmr/pglifecycle/releases/download/2.0.0-beta.5/pglifecycle-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "05c34eb5c82a638fd9af74957881337bf38057a7359bd51ba4229e0824beb051"
     end
   end
 
