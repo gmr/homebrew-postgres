@@ -1,28 +1,28 @@
 class Pgfmt < Formula
   desc "A PostgreSQL SQL formatter"
   homepage "https://github.com/gmr/pgfmt"
-  version "2.3.4"
+  version "2.3.5"
   license "BSD-3-Clause"
 
   on_macos do
     on_arm do
-      url "https://github.com/gmr/pgfmt/releases/download/v2.3.4/pgfmt-aarch64-apple-darwin.tar.gz"
-      sha256 "e38b4e4cee3ba5dc6b7074c9c5881082eaa71ef6034ae96a43b8cdf8f55de20f"
+      url "https://github.com/gmr/pgfmt/releases/download/v2.3.5/pgfmt-aarch64-apple-darwin.tar.gz"
+      sha256 "d54af8afd05fd469818fd448a6114a1c289f08e004c0c58acd15ded19e114b23"
     end
     on_intel do
-      url "https://github.com/gmr/pgfmt/releases/download/v2.3.4/pgfmt-x86_64-apple-darwin.tar.gz"
-      sha256 "19b104625d8076411359a53ac599abf35c5499389f5df5be7b2c386ccbba585e"
+      url "https://github.com/gmr/pgfmt/releases/download/v2.3.5/pgfmt-x86_64-apple-darwin.tar.gz"
+      sha256 "54922f38d1e63b00facb8c7838b083a90b69d5f2e7bb28020248cd4efcb8fb08"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gmr/pgfmt/releases/download/v2.3.4/pgfmt-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "82bd1ae35195856371fabbedf6ffe03224f10de15c437901a20331a4eac5f622"
+      url "https://github.com/gmr/pgfmt/releases/download/v2.3.5/pgfmt-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "95176a472f77bcd418c8fe900171e0d185845e1e8f4cea8da1216762ff8c6842"
     end
     on_intel do
-      url "https://github.com/gmr/pgfmt/releases/download/v2.3.4/pgfmt-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "55a99eba5e9a62ce1f69b68c66d388029f5758093ae7bfb3b91821f418dc1feb"
+      url "https://github.com/gmr/pgfmt/releases/download/v2.3.5/pgfmt-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7333e4d86f367ee8e7f4ccae3537fbb2c00df25d3d12d88172d18fcd6020bdf8"
     end
   end
 
