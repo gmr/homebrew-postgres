@@ -1,28 +1,28 @@
 class PostgresLsp < Formula
   desc "Language Server Protocol implementation for PostgreSQL and PL/pgSQL"
   homepage "https://github.com/gmr/postgres-lsp"
-  version "1.3.3"
+  version "1.3.4"
   license "BSD-3-Clause"
 
   on_macos do
     on_arm do
-      url "https://github.com/gmr/postgres-lsp/releases/download/v1.3.3/postgres-lsp-aarch64-apple-darwin.tar.gz"
-      sha256 "8d9ce78095f7c29f0a9bc44a27ea16452f715eaa710d2608ca76d9adc8679c9c"
+      url "https://github.com/gmr/postgres-lsp/releases/download/v1.3.4/postgres-lsp-aarch64-apple-darwin.tar.gz"
+      sha256 "8189deaa35ffc3d7346406601686a4da77d3a92b148a2685f6bde14472fc4930"
     end
     on_intel do
-      url "https://github.com/gmr/postgres-lsp/releases/download/v1.3.3/postgres-lsp-x86_64-apple-darwin.tar.gz"
-      sha256 "f042809a512d7093dea9e30667008fda58add10f237e4d60dd84444117bd8944"
+      url "https://github.com/gmr/postgres-lsp/releases/download/v1.3.4/postgres-lsp-x86_64-apple-darwin.tar.gz"
+      sha256 "eb82a0f0a9fd75fee34f7fc26d445eaeb03027366ce7a8e27c3485b6d5f73b6e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gmr/postgres-lsp/releases/download/v1.3.3/postgres-lsp-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d6726f259c91c39057c5e4b7f5e707c03bc626df4285e660ccd8db3ee8483bbe"
+      url "https://github.com/gmr/postgres-lsp/releases/download/v1.3.4/postgres-lsp-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "07c3b976ca21e61b7d5f7970538b6bb92a35874318be3f8c9e4ebd67d0f1d8b4"
     end
     on_intel do
-      url "https://github.com/gmr/postgres-lsp/releases/download/v1.3.3/postgres-lsp-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "df33fed1bf6f0e958114080c15a8982597a824a7bac86c43368e50763ded6ad3"
+      url "https://github.com/gmr/postgres-lsp/releases/download/v1.3.4/postgres-lsp-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0f047e47a4aac14d859288bba73cc6036c2e20020ee84848c8c70835f1812dcb"
     end
   end
 
